@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: GestionBoutiques
+  datasource:
+    url: jdbc:mysql://localhost:3306/gestion_boutique?createDatabaseIfNotExist=true
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        hbm2ddl:
+          create_namespaces: true
